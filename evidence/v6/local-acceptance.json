@@ -1,0 +1,54 @@
+{
+  "testedCommit": "2ff026042e1be8f52c2c10673bbd2306abc65839",
+  "run": 49983106356,
+  "job": 154068667254,
+  "artifact": 17084286335,
+  "unitTests": {
+    "pass": 98,
+    "fail": 0,
+    "newSynthetic": 30,
+    "historical": 68
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "buildMilliseconds": 810,
+  "historicalV5Paths": 77,
+  "historicalV5Identical": 77,
+  "previousV4Paths": 66,
+  "previousV4Identical": 66,
+  "lockEntries": 125,
+  "offline": {
+    "production": {
+      "files": 0,
+      "verified": 0,
+      "jsModules": 0,
+      "callSites": 0,
+      "phiNodes": 0,
+      "components": 0,
+      "errors": 0,
+      "requests": 0
+    },
+    "synthetic": {
+      "programs": 10,
+      "completeDomains": 10,
+      "cases": 26,
+      "completedCases": 26,
+      "callSites": 4,
+      "phiNodes": 1,
+      "mutationEvents": 8,
+      "componentCandidates": 2
+    },
+    "historical": {
+      "exports": 200,
+      "dynamicSites": 13,
+      "lockEntries": 125
+    }
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
