@@ -13,3 +13,5 @@ python tools/v11/archive_gate.py /path/to/authorized-build.zip --authorized --ou
 npm ci; npm test; npm run build; npm run test:browser
 
 Next gate: receive authorized build; verify matching bodies; inspect maps locally; recover module edges/component boundaries/CSS; compare against authorized original screenshots/runtime. Stop further speculative interpreter development. No deployment.
+
+Initial V11 CI 49990567919 stopped on V10 ZIP hash mismatch. Local ZIP manifest retained; CI now records the actual ZIP size/hash and distinguishes packaging differences from exact member identity. All member names, lengths, hashes and CRCs remain mandatory; mismatched member content fails audit. ZIP mismatch is not closed as byte-identical.

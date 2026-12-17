@@ -40,4 +40,12 @@ class AuditTests(unittest.TestCase):
     def test_artifact_tamper(self):
         p=self.dir/'github-actions-artifact-1.zip';p.write_bytes(b'tampered')
         with self.assertRaises(ValueError):verify_artifacts(self.dir,[{'id':1,'bytes':8,'sha256':'wrong','members':[]}])
+    def test_repacked_archive_member_identity(self):
+        p=self.dir/'github-actions-artifact-1.zip'; data=b'{}'
+        with zipfile.ZipFile(p,'w') as z:z.writestr('report.json',data)
+        manifest=[{'version':1,'id':1,'bytes':0,'sha256':'old','members':[{'path':'report.json','bytes':2,'sha256':hashlib.sha256(data).hexdigest()}]}]
+        packaging=[]; self.assertEqual(verify_artifacts(self.dir,manifest,packaging),{(1,'report.json'):{}})
+        self.assertFalse(packaging[0]['zipExact'])
+        manifest[0]['members'][0]['sha256']='wrong'
+        with self.assertRaises(ValueError):verify_artifacts(self.dir,manifest,[])
 if __name__=='__main__':unittest.main()
