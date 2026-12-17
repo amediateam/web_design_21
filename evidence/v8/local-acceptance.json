@@ -1,0 +1,70 @@
+{
+  "testedCommit": "508c7312dce7db5cc47270706784005bb3ac3569",
+  "run": 49985466131,
+  "job": 154076381060,
+  "artifact": 17084374913,
+  "unitTests": {
+    "pass": 172,
+    "fail": 0,
+    "newSynthetic": 41,
+    "historical": 131
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "buildMilliseconds": 1010,
+  "historicalV7Paths": 98,
+  "historicalV7Identical": 98,
+  "previousV6Paths": 87,
+  "previousV6Identical": 87,
+  "lockEntries": 125,
+  "offline": {
+    "production": {
+      "files": 0,
+      "verified": 0,
+      "executed": 0,
+      "requests": 0
+    },
+    "synthetic": {
+      "cases": 30,
+      "complete": 30,
+      "throws": 8,
+      "scalarIR": 2,
+      "loopPhis": 2,
+      "exceptionGraphs": 3,
+      "exceptionEdges": 47
+    },
+    "historical": {
+      "lockEntries": 125,
+      "prior": {
+        "exports": 200,
+        "dynamicSites": 13,
+        "lockEntries": 125,
+        "priorDifferential": 26
+      }
+    }
+  },
+  "counterexamples": {
+    "loopTDZ": {
+      "native": "ReferenceError",
+      "v6": "FINITE_PATH_RESULT 7",
+      "v7": "HOLD",
+      "v8": "COMPLETE throw ReferenceError"
+    },
+    "finallyOverride": {
+      "native": 2,
+      "v7": "HOLD",
+      "v8": "COMPLETE return 2"
+    }
+  },
+  "nativeDifferential": {
+    "pass": 30,
+    "total": 30
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
