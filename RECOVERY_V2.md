@@ -1,0 +1,5 @@
+# SNEW V2 — AST recovery laboratory
+
+Base: d9a0c1e3f4844fc4cf2a56762608edc241af73dc. V1 evidence is immutable. V2 prioritizes map probes, then parsed static imports/dynamic imports/reexports, then AST literal candidates and historical candidate URLs. Bounded same-origin HTTPS GET only, 1500 requests, 12 MiB/response, 8 minute crawl deadline, maximum 3 concurrent requests. No retry on access restriction; stop scheduling after 403/429. Do not execute downloaded JS or persist original code; output only structural metadata. AST path literals are candidates, not a verified React Router table. Named hook/call patterns undercount minified aliases. CSS tokens are syntactic observations, not computed styles. Map existence across the full deployment, original component boundaries, API contracts, UI behavior and visual parity remain HOLD until demonstrated. Browser tests target the local scaffold only. No production authentication, billing or deployment.
+
+Run npm ci (once lockfile committed), npm test, npm run build, npm run audit:v2, npm run test:browser (Chromium installed). Evidence generated under evidence/v2. No acceptance claimed until CI completes.

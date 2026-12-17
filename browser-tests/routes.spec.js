@@ -1,0 +1,4 @@
+import {test,expect} from '@playwright/test';
+import {routes} from '../src/app/routes.js';
+for(const path of routes)test('local route '+path,async({page})=>{const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto(path);await expect(page.locator('main h1')).toBeVisible();await expect(page.locator('.notice')).toContainText('recovery preview');expect(errors).toEqual([])});
+test('mobile navigation and FAQ',async({page})=>{await page.setViewportSize({width:375,height:812});await page.goto('/');await expect(page.locator('main h1')).toBeVisible();await page.locator('summary').first().click();await expect(page.locator('details').first()).toHaveAttribute('open','');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.getByRole('navigation').getByText('Pricing').click();await expect(page).toHaveURL(/pricing$/)});

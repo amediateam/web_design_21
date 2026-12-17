@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {assetUrl,analyzeJS,analyzeCSS,analyzeMap,mapRefs} from '../tools/v2/analyze.mjs';
+const url='https://snew.ai/assets/a.js';
+test('origin and path allowlist',()=>{assert.equal(assetUrl(url,'./b.js'),'https://snew.ai/assets/b.js');assert.equal(assetUrl(url,'https://elsewhere.example/a.js'),null);assert.equal(assetUrl(url,'./b.js?token=x'),null)});
+test('AST separates static imports, dynamic imports, literal candidates and paths',()=>{const m=analyzeJS('import {a as b} from "./b.js"; export {b}; const x=()=>import("./c.js"); const y=jsx(F,{path:"/pricing",title:"X"}); const q=["./d.js"];',url);assert.equal(m.parse,'PASS');assert.deepEqual(m.imports.map(x=>x.kind),['dynamic','static']);assert.equal(m.jsxCalls,1);assert.equal(m.jsxProps.title,1);assert.equal(m.routeLiterals[0].value,'/pricing');assert.ok(m.candidates.includes('https://snew.ai/assets/d.js'))});
+test('parse failures are explicit',()=>assert.equal(analyzeJS('const =',url).parse,'FAIL'));
+test('CSS extraction is structured',()=>{const m=analyzeCSS(':root{--gap:8px;color:#fff}@media(max-width:600px){a{font-family:Arial}}');assert.equal(m.parse,'PASS');assert.deepEqual(m.customProperties['--gap'],['8px']);assert.equal(m.colors['#fff'],1);assert.equal(m.media.length,1)});
+test('map rejects HTML and counts embedded sources',()=>{assert.equal(analyzeMap('<html>').valid,false);assert.deepEqual(analyzeMap(JSON.stringify({version:3,mappings:'',sources:['a'],sourcesContent:['a']})),{valid:true,sources:1,embedded:1,sections:0})});
+test('map headers and inline maps',()=>{const d=Buffer.from('{"version":3,"sources":[],"mappings":""}').toString('base64');const r=mapRefs('//# sourceMappingURL=data:application/json;base64,'+d,new Headers({'SourceMap':'b.map'}),url);assert.equal(r.inline[0].valid,true);assert.ok(r.external.includes('https://snew.ai/assets/b.map'));assert.ok(r.external.includes(url+'.map'))});
