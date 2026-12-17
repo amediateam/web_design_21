@@ -1,0 +1,64 @@
+{
+  "testedCommit": "1faa5d2a78e44efc7e43402b576f388fcf79f6a1",
+  "run": 49984375056,
+  "job": 154072821901,
+  "artifact": 17084675765,
+  "unitTests": {
+    "pass": 131,
+    "fail": 0,
+    "newSynthetic": 33,
+    "historical": 98
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "buildMilliseconds": 1080,
+  "historicalV6Paths": 87,
+  "historicalV6Identical": 87,
+  "previousV5Paths": 77,
+  "previousV5Identical": 77,
+  "lockEntries": 125,
+  "offline": {
+    "production": {
+      "files": 0,
+      "verified": 0,
+      "jsModules": 0,
+      "regions": 0,
+      "errors": 0,
+      "requests": 0
+    },
+    "synthetic": {
+      "irGraphs": 2,
+      "scalarPhis": 3,
+      "loopPhis": 2,
+      "memoryPhis": 2,
+      "counterexamplesHeld": 2,
+      "wideningStatus": "INDUCTIVE_INTERVAL",
+      "wideningIterations": 4
+    },
+    "historical": {
+      "exports": 200,
+      "dynamicSites": 13,
+      "lockEntries": 125,
+      "priorDifferential": 26
+    }
+  },
+  "independentDAGChecks": 16,
+  "counterexamples": {
+    "loopTDZ": {
+      "native": "ReferenceError",
+      "v6": "FINITE_PATH_RESULT 7",
+      "v7": "HOLD"
+    },
+    "finallyOverride": {
+      "native": 2,
+      "v7": "HOLD"
+    }
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
