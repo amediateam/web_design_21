@@ -1,0 +1,31 @@
+name: Recovery V5 data flow oracle
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V5_ACCEPTANCE.md', 'evidence/v5/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Historical baseline gate
+        run: git diff --exit-code eab71e4aced9ec8d7d8c748686df07a13d0a4f86 -- $(git ls-tree -r --name-only eab71e4aced9ec8d7d8c748686df07a13d0a4f86)
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node tools/v5/offline.mjs
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v5-dataflow-evidence
+          path: evidence/v5/generated/report.json
