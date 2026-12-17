@@ -1,0 +1,32 @@
+name: Recovery V3 offline
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V3_ACCEPTANCE.md', 'evidence/v3/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Historical baseline gate
+        run: |
+          git diff --exit-code 794d651f454b77c81f0a3c7926d3507d88a8664e -- $(git ls-tree -r --name-only 794d651f454b77c81f0a3c7926d3507d88a8664e)
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node tools/v3/offline.mjs
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v3-offline-evidence
+          path: evidence/v3/generated/offline-report.json

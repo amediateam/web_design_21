@@ -1,0 +1,961 @@
+{
+  "provenance": {
+    "artifact": 17083145038,
+    "run": 49979573135,
+    "zipSha256": "f515cd20ea91a64dbb0021e51c118ea7104ac3ecb296cae533ea59562e1a5018",
+    "members": {
+      "ast-graph.json": {
+        "bytes": 76534,
+        "sha256": "2f8a037e0e507e2e001e254e8814488efe3d2690cc4a389e65896174eff1bef9"
+      },
+      "inventory.json": {
+        "bytes": 43807,
+        "sha256": "76a2c4950a21b7a3fe533d6ff7c505af56d9cf01d314a0bcc9ab35fd3917eab8"
+      },
+      "css-design.json": {
+        "bytes": 3,
+        "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      },
+      "summary.json": {
+        "bytes": 486,
+        "sha256": "1a37051e7ca7536586f98d5892dc297b94e7e18ef7c798f0bc17e528ee5a1652"
+      }
+    },
+    "scope": "selected metadata transcribed from artifact, not bundle source"
+  },
+  "entry": "https://snew.ai/assets/index-nqOizKbO.js",
+  "entrySha256": "de77fe634ef20afea45b145708a0c9e54c0b4d633449bf7b87aaf71dabf5a554",
+  "exports": [
+    {
+      "local": "Za",
+      "exported": "$"
+    },
+    {
+      "local": "Wr",
+      "exported": "A"
+    },
+    {
+      "local": "oR",
+      "exported": "B"
+    },
+    {
+      "local": "fc",
+      "exported": "C"
+    },
+    {
+      "local": "Tb",
+      "exported": "D"
+    },
+    {
+      "local": "Cn",
+      "exported": "E"
+    },
+    {
+      "local": "WC",
+      "exported": "F"
+    },
+    {
+      "local": "zb",
+      "exported": "G"
+    },
+    {
+      "local": "hc",
+      "exported": "H"
+    },
+    {
+      "local": "db",
+      "exported": "I"
+    },
+    {
+      "local": "rS",
+      "exported": "J"
+    },
+    {
+      "local": "pc",
+      "exported": "K"
+    },
+    {
+      "local": "DR",
+      "exported": "L"
+    },
+    {
+      "local": "vR",
+      "exported": "M"
+    },
+    {
+      "local": "Gr",
+      "exported": "N"
+    },
+    {
+      "local": "pR",
+      "exported": "O"
+    },
+    {
+      "local": "W1",
+      "exported": "P"
+    },
+    {
+      "local": "hR",
+      "exported": "Q"
+    },
+    {
+      "local": "gR",
+      "exported": "R"
+    },
+    {
+      "local": "$R",
+      "exported": "S"
+    },
+    {
+      "local": "we",
+      "exported": "T"
+    },
+    {
+      "local": "mR",
+      "exported": "U"
+    },
+    {
+      "local": "ri",
+      "exported": "V"
+    },
+    {
+      "local": "wR",
+      "exported": "W"
+    },
+    {
+      "local": "yc",
+      "exported": "X"
+    },
+    {
+      "local": "QC",
+      "exported": "Y"
+    },
+    {
+      "local": "KC",
+      "exported": "Z"
+    },
+    {
+      "local": "Je",
+      "exported": "_"
+    },
+    {
+      "local": "ak",
+      "exported": "a"
+    },
+    {
+      "local": "_R",
+      "exported": "a$"
+    },
+    {
+      "local": "YC",
+      "exported": "a0"
+    },
+    {
+      "local": "Rr",
+      "exported": "a1"
+    },
+    {
+      "local": "Yt",
+      "exported": "a2"
+    },
+    {
+      "local": "h0",
+      "exported": "a3"
+    },
+    {
+      "local": "XC",
+      "exported": "a4"
+    },
+    {
+      "local": "yR",
+      "exported": "a5"
+    },
+    {
+      "local": "qC",
+      "exported": "a6"
+    },
+    {
+      "local": "J2",
+      "exported": "a7"
+    },
+    {
+      "local": "cR",
+      "exported": "a8"
+    },
+    {
+      "local": "dR",
+      "exported": "a9"
+    },
+    {
+      "local": "BS",
+      "exported": "aA"
+    },
+    {
+      "local": "_n",
+      "exported": "aB"
+    },
+    {
+      "local": "z1",
+      "exported": "aC"
+    },
+    {
+      "local": "ik",
+      "exported": "aD"
+    },
+    {
+      "local": "DS",
+      "exported": "aE"
+    },
+    {
+      "local": "jS",
+      "exported": "aF"
+    },
+    {
+      "local": "Bd",
+      "exported": "aG"
+    },
+    {
+      "local": "U1",
+      "exported": "aH"
+    },
+    {
+      "local": "MS",
+      "exported": "aI"
+    },
+    {
+      "local": "$S",
+      "exported": "aJ"
+    },
+    {
+      "local": "IS",
+      "exported": "aK"
+    },
+    {
+      "local": "zS",
+      "exported": "aL"
+    },
+    {
+      "local": "Q6",
+      "exported": "aM"
+    },
+    {
+      "local": "X6",
+      "exported": "aN"
+    },
+    {
+      "local": "F1",
+      "exported": "aO"
+    },
+    {
+      "local": "Cr",
+      "exported": "aP"
+    },
+    {
+      "local": "Fc",
+      "exported": "aQ"
+    },
+    {
+      "local": "Aa",
+      "exported": "aR"
+    },
+    {
+      "local": "mC",
+      "exported": "aS"
+    },
+    {
+      "local": "FR",
+      "exported": "aT"
+    },
+    {
+      "local": "zR",
+      "exported": "aU"
+    },
+    {
+      "local": "LS",
+      "exported": "aV"
+    },
+    {
+      "local": "TS",
+      "exported": "aW"
+    },
+    {
+      "local": "xR",
+      "exported": "aX"
+    },
+    {
+      "local": "CR",
+      "exported": "aY"
+    },
+    {
+      "local": "RR",
+      "exported": "aZ"
+    },
+    {
+      "local": "AR",
+      "exported": "a_"
+    },
+    {
+      "local": "Gb",
+      "exported": "aa"
+    },
+    {
+      "local": "Zr",
+      "exported": "ab"
+    },
+    {
+      "local": "sR",
+      "exported": "ac"
+    },
+    {
+      "local": "tR",
+      "exported": "ad"
+    },
+    {
+      "local": "eR",
+      "exported": "ae"
+    },
+    {
+      "local": "Ob",
+      "exported": "af"
+    },
+    {
+      "local": "nR",
+      "exported": "ag"
+    },
+    {
+      "local": "rR",
+      "exported": "ah"
+    },
+    {
+      "local": "iR",
+      "exported": "ai"
+    },
+    {
+      "local": "Wb",
+      "exported": "aj"
+    },
+    {
+      "local": "uR",
+      "exported": "ak"
+    },
+    {
+      "local": "Fb",
+      "exported": "al"
+    },
+    {
+      "local": "BC",
+      "exported": "am"
+    },
+    {
+      "local": "mS",
+      "exported": "an"
+    },
+    {
+      "local": "bt",
+      "exported": "ao"
+    },
+    {
+      "local": "PR",
+      "exported": "ap"
+    },
+    {
+      "local": "ls",
+      "exported": "aq"
+    },
+    {
+      "local": "WS",
+      "exported": "ar"
+    },
+    {
+      "local": "Tt",
+      "exported": "as"
+    },
+    {
+      "local": "ph",
+      "exported": "at"
+    },
+    {
+      "local": "he",
+      "exported": "au"
+    },
+    {
+      "local": "Ud",
+      "exported": "av"
+    },
+    {
+      "local": "US",
+      "exported": "aw"
+    },
+    {
+      "local": "Vd",
+      "exported": "ax"
+    },
+    {
+      "local": "VS",
+      "exported": "ay"
+    },
+    {
+      "local": "jR",
+      "exported": "az"
+    },
+    {
+      "local": "K1",
+      "exported": "b"
+    },
+    {
+      "local": "UR",
+      "exported": "b$"
+    },
+    {
+      "local": "MR",
+      "exported": "b0"
+    },
+    {
+      "local": "FS",
+      "exported": "b1"
+    },
+    {
+      "local": "OS",
+      "exported": "b2"
+    },
+    {
+      "local": "OR",
+      "exported": "b3"
+    },
+    {
+      "local": "TR",
+      "exported": "b4"
+    },
+    {
+      "local": "XR",
+      "exported": "b5"
+    },
+    {
+      "local": "Ot",
+      "exported": "b6"
+    },
+    {
+      "local": "NS",
+      "exported": "b7"
+    },
+    {
+      "local": "gS",
+      "exported": "b8"
+    },
+    {
+      "local": "L0",
+      "exported": "b9"
+    },
+    {
+      "local": "Hv",
+      "exported": "bA"
+    },
+    {
+      "local": "_S",
+      "exported": "bB"
+    },
+    {
+      "local": "nx",
+      "exported": "bC"
+    },
+    {
+      "local": "ZS",
+      "exported": "bD"
+    },
+    {
+      "local": "ZR",
+      "exported": "bE"
+    },
+    {
+      "local": "q6",
+      "exported": "bF"
+    },
+    {
+      "local": "GR",
+      "exported": "bG"
+    },
+    {
+      "local": "J6",
+      "exported": "bH"
+    },
+    {
+      "local": "eC",
+      "exported": "bI"
+    },
+    {
+      "local": "LR",
+      "exported": "bJ"
+    },
+    {
+      "local": "gf",
+      "exported": "bK"
+    },
+    {
+      "local": "KR",
+      "exported": "bL"
+    },
+    {
+      "local": "tC",
+      "exported": "bM"
+    },
+    {
+      "local": "$l",
+      "exported": "bN"
+    },
+    {
+      "local": "NR",
+      "exported": "bO"
+    },
+    {
+      "local": "nC",
+      "exported": "bP"
+    },
+    {
+      "local": "Iv",
+      "exported": "bQ"
+    },
+    {
+      "local": "lk",
+      "exported": "bR"
+    },
+    {
+      "local": "ER",
+      "exported": "bS"
+    },
+    {
+      "local": "HS",
+      "exported": "bT"
+    },
+    {
+      "local": "bR",
+      "exported": "bU"
+    },
+    {
+      "local": "SR",
+      "exported": "bV"
+    },
+    {
+      "local": "$o",
+      "exported": "bW"
+    },
+    {
+      "local": "BR",
+      "exported": "bX"
+    },
+    {
+      "local": "n1",
+      "exported": "bY"
+    },
+    {
+      "local": "ek",
+      "exported": "bZ"
+    },
+    {
+      "local": "jE",
+      "exported": "b_"
+    },
+    {
+      "local": "G4",
+      "exported": "ba"
+    },
+    {
+      "local": "ht",
+      "exported": "bb"
+    },
+    {
+      "local": "Z4",
+      "exported": "bc"
+    },
+    {
+      "local": "oe",
+      "exported": "bd"
+    },
+    {
+      "local": "gs",
+      "exported": "be"
+    },
+    {
+      "local": "Xv",
+      "exported": "bf"
+    },
+    {
+      "local": "Yr",
+      "exported": "bg"
+    },
+    {
+      "local": "Qd",
+      "exported": "bh"
+    },
+    {
+      "local": "us",
+      "exported": "bi"
+    },
+    {
+      "local": "Fo",
+      "exported": "bj"
+    },
+    {
+      "local": "IR",
+      "exported": "bk"
+    },
+    {
+      "local": "hh",
+      "exported": "bl"
+    },
+    {
+      "local": "Ne",
+      "exported": "bm"
+    },
+    {
+      "local": "P4",
+      "exported": "bn"
+    },
+    {
+      "local": "D4",
+      "exported": "bo"
+    },
+    {
+      "local": "Wt",
+      "exported": "bp"
+    },
+    {
+      "local": "Kt",
+      "exported": "bq"
+    },
+    {
+      "local": "jv",
+      "exported": "br"
+    },
+    {
+      "local": "Kd",
+      "exported": "bs"
+    },
+    {
+      "local": "X4",
+      "exported": "bt"
+    },
+    {
+      "local": "ef",
+      "exported": "bu"
+    },
+    {
+      "local": "u1",
+      "exported": "bv"
+    },
+    {
+      "local": "lx",
+      "exported": "bw"
+    },
+    {
+      "local": "hv",
+      "exported": "bx"
+    },
+    {
+      "local": "lr",
+      "exported": "by"
+    },
+    {
+      "local": "A4",
+      "exported": "bz"
+    },
+    {
+      "local": "In",
+      "exported": "c"
+    },
+    {
+      "local": "HR",
+      "exported": "c0"
+    },
+    {
+      "local": "Zd",
+      "exported": "c1"
+    },
+    {
+      "local": "tk",
+      "exported": "c2"
+    },
+    {
+      "local": "V1",
+      "exported": "c3"
+    },
+    {
+      "local": "JR",
+      "exported": "c4"
+    },
+    {
+      "local": "xC",
+      "exported": "c5"
+    },
+    {
+      "local": "ss",
+      "exported": "c6"
+    },
+    {
+      "local": "qR",
+      "exported": "c7"
+    },
+    {
+      "local": "nk",
+      "exported": "c8"
+    },
+    {
+      "local": "rk",
+      "exported": "c9"
+    },
+    {
+      "local": "Zh",
+      "exported": "ca"
+    },
+    {
+      "local": "VC",
+      "exported": "cb"
+    },
+    {
+      "local": "F2",
+      "exported": "cc"
+    },
+    {
+      "local": "fC",
+      "exported": "cd"
+    },
+    {
+      "local": "pC",
+      "exported": "ce"
+    },
+    {
+      "local": "QR",
+      "exported": "cf"
+    },
+    {
+      "local": "Uh",
+      "exported": "cg"
+    },
+    {
+      "local": "YR",
+      "exported": "ch"
+    },
+    {
+      "local": "Kr",
+      "exported": "d"
+    },
+    {
+      "local": "qb",
+      "exported": "e"
+    },
+    {
+      "local": "GC",
+      "exported": "f"
+    },
+    {
+      "local": "Jb",
+      "exported": "g"
+    },
+    {
+      "local": "ZC",
+      "exported": "h"
+    },
+    {
+      "local": "Z1",
+      "exported": "i"
+    },
+    {
+      "local": "E",
+      "exported": "j"
+    },
+    {
+      "local": "JC",
+      "exported": "k"
+    },
+    {
+      "local": "Qb",
+      "exported": "l"
+    },
+    {
+      "local": "ok",
+      "exported": "m"
+    },
+    {
+      "local": "jb",
+      "exported": "n"
+    },
+    {
+      "local": "$d",
+      "exported": "o"
+    },
+    {
+      "local": "kR",
+      "exported": "p"
+    },
+    {
+      "local": "lR",
+      "exported": "q"
+    },
+    {
+      "local": "u",
+      "exported": "r"
+    },
+    {
+      "local": "$r",
+      "exported": "s"
+    },
+    {
+      "local": "aR",
+      "exported": "t"
+    },
+    {
+      "local": "Ib",
+      "exported": "u"
+    },
+    {
+      "local": "pb",
+      "exported": "v"
+    },
+    {
+      "local": "fR",
+      "exported": "w"
+    },
+    {
+      "local": "cn",
+      "exported": "x"
+    },
+    {
+      "local": "X",
+      "exported": "y"
+    },
+    {
+      "local": "Sn",
+      "exported": "z"
+    }
+  ],
+  "imports": [
+    {
+      "kind": "dynamic",
+      "offset": 438393,
+      "target": "https://snew.ai/assets/productFunnelPersistence-DP8mioD3.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 438342,
+      "target": "https://snew.ai/assets/deadKeysCleanup-ryLj_IGy.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 438181,
+      "target": "https://snew.ai/assets/App-BX2gBjO5.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 437556,
+      "target": "https://snew.ai/assets/LoggedInHomeSandboxPage-BWnxvBTt.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 437300,
+      "target": "https://snew.ai/assets/VerticalLandingEntry-CBJTfgRd.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 436730,
+      "target": "https://snew.ai/assets/LandingPage-Bj8jnVnV.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 436612,
+      "target": "https://snew.ai/assets/LandingMainPage-C7RnYEm5.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 436503,
+      "target": "https://snew.ai/assets/index-S1JauPkd.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 435998,
+      "target": "https://snew.ai/assets/LandingCampaignPage-Daxz-p-N.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 435911,
+      "target": "https://snew.ai/assets/index-S1JauPkd.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 435662,
+      "target": "https://snew.ai/assets/guestCampaignEntry-C1PT4qyX.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 432328,
+      "target": "https://snew.ai/assets/sentryClient-3bvIZ65-.js",
+      "specifiers": []
+    },
+    {
+      "kind": "dynamic",
+      "offset": 411870,
+      "target": "https://snew.ai/assets/generationAdapter-DVs6-RHi.js",
+      "specifiers": []
+    }
+  ],
+  "metrics": {
+    "jsxCalls": 424,
+    "functions": 2020,
+    "topLevel": 1217,
+    "propNames": 154,
+    "propOccurrences": 717,
+    "hookSignals": 261,
+    "assetCandidates": 221,
+    "routeLiterals": 0,
+    "cssModules": 0,
+    "networkCalls": {
+      "fetch": 2
+    }
+  },
+  "hooks": {
+    "useState": 47,
+    "useEffect": 47,
+    "useCallback": 37,
+    "useRef": 64,
+    "useMemo": 19,
+    "useMedium": 1,
+    "useReducer": 3,
+    "useContext": 34,
+    "useLayoutEffect": 3,
+    "useTransition": 1,
+    "useSyncExternalStore": 1,
+    "useInsertionEffect": 1,
+    "useImperativeHandle": 1,
+    "useId": 1,
+    "useDeferredValue": 1
+  },
+  "stateSignals": {
+    "useState": 47,
+    "useEffect": 47,
+    "useCallback": 37,
+    "useRef": 64,
+    "useMemo": 19,
+    "useReducer": 3,
+    "useContext": 34,
+    "createContext": 15,
+    "lazy": 1
+  },
+  "blocked": {
+    "url": "https://snew.ai/board-loading.css.map",
+    "status": 403
+  },
+  "map404": [
+    "/assets/index-nqOizKbO.js.map",
+    "/assets/index-BmxZ-bOf.css.map",
+    "/assets/App-BX2gBjO5.js.map"
+  ]
+}
