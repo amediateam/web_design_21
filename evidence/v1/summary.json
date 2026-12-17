@@ -1,0 +1,40 @@
+{
+  "run": 49978839108,
+  "artifact": 17080794717,
+  "source_commit": "f8b5d179833bfe18375bd2c6f6cb4503ccdbd918",
+  "requests": 100,
+  "status_counts": {
+    "200": 99,
+    "404": 1
+  },
+  "js": 78,
+  "css": 17,
+  "other": 5,
+  "candidate_edges": 1805,
+  "unique_typed_candidate_edges": 1590,
+  "distinct_candidate_targets": 732,
+  "distinct_unvisited_edge_targets": 635,
+  "remaining_queue_entries": 1577,
+  "valid_maps": 0,
+  "entry": {
+    "url": "https://snew.ai/assets/index-nqOizKbO.js",
+    "status": 200,
+    "content_type": "application/javascript",
+    "final_url": "https://snew.ai/assets/index-nqOizKbO.js",
+    "bytes": 441012,
+    "sha256": "de77fe634ef20afea45b145708a0c9e54c0b4d633449bf7b87aaf71dabf5a554",
+    "vite_marker": true
+  },
+  "map_probes": [
+    {
+      "url": "https://snew.ai/assets/index-nqOizKbO.js.map",
+      "status": 404
+    }
+  ],
+  "tests": {
+    "pass": 5,
+    "fail": 0
+  },
+  "build": "PASS",
+  "browser": "NOT RUN"
+}
