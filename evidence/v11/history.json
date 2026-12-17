@@ -1,0 +1,62 @@
+[
+  {
+    "version": 1,
+    "sha": "d9a0c1e3f4844fc4cf2a56762608edc241af73dc",
+    "files": 31,
+    "identicalInV10": 28
+  },
+  {
+    "version": 2,
+    "sha": "794d651f454b77c81f0a3c7926d3507d88a8664e",
+    "files": 47,
+    "identicalInV10": 47
+  },
+  {
+    "version": 3,
+    "sha": "e03e1302ad65f1542d8d63545d360b3872c05c83",
+    "files": 56,
+    "identicalInV10": 56
+  },
+  {
+    "version": 4,
+    "sha": "eab71e4aced9ec8d7d8c748686df07a13d0a4f86",
+    "files": 66,
+    "identicalInV10": 66
+  },
+  {
+    "version": 5,
+    "sha": "6cd1ed6ea57e1fc34e1191cc7056fad7a241e75b",
+    "files": 77,
+    "identicalInV10": 77
+  },
+  {
+    "version": 6,
+    "sha": "e8f981aec7dbb192c5ba649d8889f90ddc71bf60",
+    "files": 87,
+    "identicalInV10": 87
+  },
+  {
+    "version": 7,
+    "sha": "85088124739a7aac00891ab80043b41f952e68a8",
+    "files": 98,
+    "identicalInV10": 98
+  },
+  {
+    "version": 8,
+    "sha": "5392e447d4d15e5fa02f6244285614b42839a90c",
+    "files": 107,
+    "identicalInV10": 107
+  },
+  {
+    "version": 9,
+    "sha": "fb8067e497af70eb41863b91b04e1c08b7c36607",
+    "files": 116,
+    "identicalInV10": 116
+  },
+  {
+    "version": 10,
+    "sha": "a9bcca9f714ae891721a7d291a5a4f1eacfeff3f",
+    "files": 126,
+    "identicalInV10": 126
+  }
+]

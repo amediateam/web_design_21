@@ -1,0 +1,40 @@
+name: Recovery V11 evidence audit
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V11_ACCEPTANCE.md', 'evidence/v11/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify local archive gate
+        run: python -m unittest discover -s tools/v11 -p 'test_*.py'
+      - name: Download historical GitHub artifacts only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/snew-history
+          for id in 17080794717 17083145038 17082309443 17083161364 17083482660 17084286335 17084675765 17084374913 17084904056 17085907899; do
+            gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "/tmp/snew-history/github-actions-artifact-$id.zip"
+          done
+      - run: python tools/v11/audit.py /tmp/snew-history
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v11-readiness-evidence
+          path: evidence/v11/generated/report.json
