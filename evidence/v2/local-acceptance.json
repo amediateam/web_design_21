@@ -1,0 +1,25 @@
+{
+  "testedCommit": "576689d8fbabed0ce19ed100565b900c1ded78a8",
+  "run": 49979777810,
+  "job": 154057835449,
+  "unitTests": {
+    "pass": 12,
+    "fail": 0
+  },
+  "browserTests": {
+    "pass": 12,
+    "fail": 0,
+    "scope": "local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "historicalPaths": 31,
+  "historicalIdenticalBlobs": 28,
+  "changedHistoricalFiles": [
+    ".github/workflows/recovery.yml",
+    "package.json",
+    "src/pages/Home.jsx"
+  ],
+  "productionAudit": "SKIPPED; previous HTTP 403 unchanged",
+  "visualParity": "HOLD"
+}
