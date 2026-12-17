@@ -1,0 +1,59 @@
+{
+  "testedCommit": "a88dc2ea71c2f276a42fb78180e14d3dd85afdd5",
+  "run": 49986395664,
+  "job": 154079377104,
+  "artifact": 17084904056,
+  "unitTests": {
+    "pass": 246,
+    "fail": 0,
+    "newTests": 74,
+    "historical": 172
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "buildMilliseconds": 936,
+  "historicalV8Paths": 107,
+  "historicalV8Identical": 107,
+  "previousV7Paths": 98,
+  "previousV7Identical": 98,
+  "lockEntries": 125,
+  "offline": {
+    "production": {
+      "files": 0,
+      "verified": 0,
+      "executed": 0,
+      "requests": 0
+    },
+    "synthetic": {
+      "newCases": 40,
+      "newMatched": 40,
+      "historicalCases": 30,
+      "historicalMatched": 30
+    },
+    "historical": {
+      "lockEntries": 125,
+      "prior": {
+        "cases": 30,
+        "complete": 30,
+        "throws": 8,
+        "scalarIR": 2,
+        "loopPhis": 2,
+        "exceptionGraphs": 3,
+        "exceptionEdges": 47
+      }
+    }
+  },
+  "nativeDifferential": {
+    "newPass": 40,
+    "newTotal": 40,
+    "v8OracleRegressionPass": 30,
+    "v8OracleRegressionTotal": 30
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
