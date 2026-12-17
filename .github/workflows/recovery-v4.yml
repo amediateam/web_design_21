@@ -1,0 +1,31 @@
+name: Recovery V4 static semantic oracle
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V4_ACCEPTANCE.md', 'evidence/v4/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Historical baseline gate
+        run: git diff --exit-code e03e1302ad65f1542d8d63545d360b3872c05c83 -- $(git ls-tree -r --name-only e03e1302ad65f1542d8d63545d360b3872c05c83)
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node tools/v4/offline.mjs
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v4-semantic-evidence
+          path: evidence/v4/generated/report.json
