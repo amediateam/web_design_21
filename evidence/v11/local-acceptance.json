@@ -1,0 +1,67 @@
+{
+  "testedCommit": "3da0c494d190824b3d3e23cca81dc1e7db8d02a6",
+  "run": 49991078481,
+  "job": 154094621895,
+  "artifact": 17087905092,
+  "previousRuns": [
+    {
+      "id": 49990567919,
+      "status": "FAIL",
+      "reason": "V11 manifest transcription typo"
+    },
+    {
+      "id": 49990697010,
+      "status": "PASS_DIAGNOSTIC",
+      "zipExact": 9,
+      "membersVerified": 13
+    }
+  ],
+  "unitTests": {
+    "pass": 357,
+    "fail": 0
+  },
+  "auditTests": {
+    "pass": 12,
+    "fail": 0
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "local scaffold only"
+  },
+  "totalTests": 385,
+  "build": "PASS",
+  "buildMilliseconds": 1070,
+  "npmCi": "PASS",
+  "historicalV10Paths": 126,
+  "historicalV10Identical": 126,
+  "repositoryFilesAfterAcceptance": 135,
+  "offline": {
+    "artifactsVerified": 10,
+    "bodyHashConflicts": 0,
+    "dynamicSites": 13,
+    "exports": 200,
+    "historicalFilesIdentical": 126,
+    "httpObservations": {
+      "200": 101,
+      "403": 1,
+      "404": 4
+    },
+    "lockEntries": 125,
+    "membersVerified": 13,
+    "observations": 106,
+    "originalBodiesAvailable": 0,
+    "originalEntrySha256": "de77fe634ef20afea45b145708a0c9e54c0b4d633449bf7b87aaf71dabf5a554",
+    "productionRequestsV11": 0,
+    "unique200": 99,
+    "uniqueCss200": 17,
+    "uniqueDynamicTargets": 12,
+    "uniqueJs200": 78,
+    "uniqueUrls": 103,
+    "zipExact": 10,
+    "zipPackagingDifferences": 0
+  },
+  "originalSourceStatus": "HOLD",
+  "priorHTTP403": "BLOCKED",
+  "productionNetworkRequests": 0
+}
