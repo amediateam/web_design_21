@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {routes,nav} from '../src/app/routes.js';
+import {slugify} from '../src/utils/slugify.js';
+import {categories,industries} from '../src/data/catalog.js';
+import {generateCreative} from '../src/services/creativeService.js';
+test('11 observed routes, unique',()=>{assert.equal(routes.length,11);assert.equal(new Set(routes).size,11)});
+test('navigation targets observed',()=>nav.forEach(([p])=>assert.ok(routes.includes(p))));
+test('observed detail slugs',()=>{assert.equal(slugify('Fashion'),'fashion');assert.equal(slugify('Jewelry'),'jewelry')});
+test('category sets',()=>{assert.equal(categories.length,14);assert.equal(industries.length,9)});
+test('unknown backend fails closed',async()=>assert.rejects(generateCreative(),/contract not recovered/));
