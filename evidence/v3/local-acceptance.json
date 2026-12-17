@@ -1,0 +1,59 @@
+{
+  "testedCommit": "9561d12104191c05842eca60b50487ed6188883c",
+  "run": 49980596856,
+  "job": 154060489394,
+  "artifact": 17082309443,
+  "unitTests": {
+    "pass": 24,
+    "fail": 0
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "historicalV2Paths": 47,
+  "historicalV2Identical": 47,
+  "previousV1Paths": 31,
+  "previousV1Identical": 28,
+  "offline": {
+    "historical": {
+      "js": 78,
+      "css": 17,
+      "lockEntries": 125,
+      "entryHashMatches": true,
+      "edgeCounts": {
+        "v1": 1805,
+        "v2": 234
+      }
+    },
+    "entry": {
+      "exports": 200,
+      "uniqueExports": 200,
+      "dynamicSites": 13,
+      "uniqueTargets": 12,
+      "sitesCorroboratedV1": 13,
+      "semanticNamesResolved": 0,
+      "jsxCalls": 424,
+      "functions": 2020,
+      "topLevel": 1217,
+      "propNames": 154,
+      "propOccurrences": 717,
+      "hookSignals": 261,
+      "assetCandidates": 221,
+      "routeLiterals": 0,
+      "cssModules": 0,
+      "networkCalls": {
+        "fetch": 2
+      }
+    },
+    "localFiles": 0,
+    "localModules": 0,
+    "localErrors": 0,
+    "productionStatus": "BLOCKED: previous HTTP 403; no network requests"
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
