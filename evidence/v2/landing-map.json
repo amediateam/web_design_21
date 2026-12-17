@@ -1,0 +1,30 @@
+{
+  "source": "V1 verified production chunk names; V2 AST crawl stopped on 403 before Landing chunks",
+  "entries": [
+    {
+      "chunk": "LandingHeading-CUWm1sx4.js",
+      "target": "src/features/landing/LandingHeading.jsx",
+      "confidence": "filename-role only"
+    },
+    {
+      "chunk": "ProductFeaturesGrid-C501eU0z.js",
+      "target": "src/features/landing/ProductFeaturesGrid.jsx",
+      "confidence": "filename-role only"
+    },
+    {
+      "chunk": "FaqSection-DWOuvTQI.js",
+      "target": "src/components/Faq.jsx",
+      "confidence": "filename-role only"
+    },
+    {
+      "chunk": "LandingMainPage-C7RnYEm5.js",
+      "target": "src/pages/Home.jsx",
+      "confidence": "filename-role only"
+    },
+    {
+      "chunk": "LandingPage-Bj8jnVnV.js",
+      "target": "src/pages/Home.jsx",
+      "confidence": "filename-role only"
+    }
+  ]
+}

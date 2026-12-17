@@ -1,0 +1,36 @@
+{
+  "requests": 6,
+  "http": {
+    "200": 2,
+    "403": 1,
+    "404": 3
+  },
+  "js": 1,
+  "jsParsed": 1,
+  "css": 0,
+  "cssParsed": 0,
+  "mapProbes": 4,
+  "validMaps": 0,
+  "validInlineMaps": 0,
+  "edges": 235,
+  "uniqueTypedEdges": 234,
+  "astImportEdges": 13,
+  "unresolvedImportTargets": 12,
+  "pending": 726,
+  "restricted": true,
+  "deadlineReached": false,
+  "limit": 1500,
+  "routeLiteralCount": 0,
+  "cssCustomPropertyNames": 0,
+  "requestErrors": 1,
+  "entryMatchesV1": true,
+  "sourceCommit": "0317c951614c427cc683369d84e8ce3868ef6e6a",
+  "run": 49979573135,
+  "artifact": 17083145038,
+  "unitTests": {
+    "pass": 11,
+    "fail": 0
+  },
+  "build": "PASS",
+  "browser": "BLOCKED: unsupported runner OS"
+}

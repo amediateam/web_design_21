@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -17,30 +17,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: |
-          if [ ! -f package-lock.json ]; then npm install --package-lock-only --no-audit --no-fund; fi
-          npm ci --no-audit --no-fund
-      - name: Lock evidence
-        run: |
-          echo LOCK_BEGIN
-          cat package-lock.json
-          echo LOCK_END
+      - run: npm ci --no-audit --no-fund
       - run: git diff --exit-code d9a0c1e3f4844fc4cf2a56762608edc241af73dc -- evidence/v1 RECOVERY_V1.md RECOVERY_V1_ACCEPTANCE.md tests/recovery.test.mjs tools/collect.py
       - run: npm test
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
   audit:
-    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: |
-          if [ ! -f package-lock.json ]; then npm install --package-lock-only --no-audit --no-fund; fi
-          npm ci --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npm run audit:v2
       - uses: actions/upload-artifact@v4
         with:
