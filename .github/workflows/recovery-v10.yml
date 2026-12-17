@@ -1,0 +1,31 @@
+name: Recovery V10 reference records
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V10_ACCEPTANCE.md', 'evidence/v10/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Historical baseline gate
+        run: git diff --exit-code fb8067e497af70eb41863b91b04e1c08b7c36607 -- $(git ls-tree -r --name-only fb8067e497af70eb41863b91b04e1c08b7c36607)
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node tools/v10/offline.mjs
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v10-reference-evidence
+          path: evidence/v10/generated/report.json
