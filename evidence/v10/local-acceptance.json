@@ -1,0 +1,73 @@
+{
+  "testedCommit": "1740e751a9dbb1eb1e0b0bbaa7026e4d69028e8f",
+  "run": 49988497601,
+  "job": 154086187956,
+  "artifact": 17085907899,
+  "unitTests": {
+    "pass": 357,
+    "fail": 0,
+    "newTests": 111,
+    "historical": 246
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "buildMilliseconds": 1000,
+  "historicalV9Paths": 116,
+  "historicalV9Identical": 116,
+  "previousV8Paths": 107,
+  "previousV8Identical": 107,
+  "lockEntries": 125,
+  "offline": {
+    "production": {
+      "files": 0,
+      "verified": 0,
+      "executed": 0,
+      "requests": 0
+    },
+    "synthetic": {
+      "newCases": 36,
+      "newMatched": 36,
+      "v9Cases": 40,
+      "v9Matched": 40,
+      "v8Cases": 30,
+      "v8Matched": 30
+    },
+    "historical": {
+      "lockEntries": 125,
+      "prior": {
+        "newCases": 40,
+        "newMatched": 40,
+        "historicalCases": 30,
+        "historicalMatched": 30
+      }
+    }
+  },
+  "nativeDifferential": {
+    "newPass": 36,
+    "newTotal": 36,
+    "v9Regression": 40,
+    "v8Regression": 30,
+    "additionalModuleNativeComparison": 1
+  },
+  "counterexample": {
+    "parenthesizedOptionalMethod": {
+      "native": 7,
+      "v9": "TypeError",
+      "v10": 7
+    }
+  },
+  "priorArtifact": {
+    "id": 17084904056,
+    "bytes": 4915,
+    "sha256": "7960676065043c3d3b6309aee8cb3d8f098809b9cece616b8c4262713a839568",
+    "memberBytes": 113215,
+    "memberSha256": "021bcfec8f9223fe5e51b40a14d6fc5c1f9fc1ac3ff476625def97f4efc76eb4"
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
