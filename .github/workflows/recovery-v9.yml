@@ -1,0 +1,31 @@
+name: Recovery V9 object semantics
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['RECOVERY_V9_ACCEPTANCE.md', 'evidence/v9/local-acceptance.json']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Historical baseline gate
+        run: git diff --exit-code 5392e447d4d15e5fa02f6244285614b42839a90c -- $(git ls-tree -r --name-only 5392e447d4d15e5fa02f6244285614b42839a90c)
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: node tools/v9/offline.mjs
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snew-v9-object-evidence
+          path: evidence/v9/generated/report.json

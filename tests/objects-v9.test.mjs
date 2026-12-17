@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {run} from '../tools/v9/runtime.mjs';
+import {cases} from './fixtures/v9/objects.mjs';
+import {cases as historical} from './fixtures/v8/programs.mjs';
+for(const [label,source,args,expected] of cases)test('V9 native '+label,()=>{const native=Function('"use strict";'+source+';return main')()(...args);assert.ok(Object.is(native,expected));const r=run('fixture.js',source,'main',args);assert.equal(r.status,'COMPLETE',r.reason);assert.equal(r.completion,'return',r.errorName);assert.ok(Object.is(r.value,native),JSON.stringify(r))});
+for(const [label,source,args,expected] of historical)test('V9 V8 differential regression '+label,()=>{const r=run('fixture.js',source,'main',args);assert.equal(r.status,'COMPLETE',r.reason);assert.deepEqual({completion:r.completion,...(r.errorName?{errorName:r.errorName}:{value:r.value})},expected)});
+test('unmodeled builtin cannot access host',()=>{const r=run('a.js','function main(){return process.pid}','main');assert.equal(r.completion,'throw');assert.equal(r.errorName,'ReferenceError')});
+test('custom iterator not interpreted',()=>assert.equal(run('a.js','function main(){const [x]={};return x}','main').status,'HOLD'));
+test('unsupported descriptor accessor primitive rejects',()=>{const r=run('a.js','function main(){const o={};try{Object.defineProperty(o,"x",{get:1})}catch(e){return e.name}}','main');assert.equal(r.value,'TypeError')});
+test('budget remains HOLD',()=>assert.equal(run('a.js','function main(){try{while(true){}}catch(e){return 1}}','main',[],{maxSteps:40}).status,'HOLD'));

@@ -1,0 +1,7 @@
+# V9 object semantics laboratory
+
+Base 5392e447d4d15e5fa02f6244285614b42839a90c. Append-only. V8 artifact 17084374913 verified: ZIP SHA-256 cedb90676571e1996ee5a2965eea6d9b0a449ecae97dcd14890544e5f3accb34, report.json 80135 bytes, SHA-256 debefc188adfbc484ebda5d7168b34b379d3832b9c908726b48db7a79902c7e3. No production bodies. No requests to production; prior HTTP 403 remains BLOCKED.
+
+Separate V9 simulator extends V8 with isolated model objects, descriptor flags, prototype chains, accessor receiver, direct method/arrow this, array/object patterns, default/rest parameters, optional chains, limited modeled Object global and undefined. No arbitrary host invocation, no production code executed. Native differential execution restricted to checked-in fixtures. Global resolution is a deliberately narrow modeled environment, not browser/Node global parity. Unsupported objects (symbols, proxies, classes, exotic objects, custom iterators, coercion, full array methods, native prototypes, getters outside model, general host APIs, async/ESM) remain HOLD. Function objects and property reference corner cases not fully modeled. Full descriptor/ECMAScript conformance not certified. V8 fixtures rerun in V9; historical files untouched. Ingestion metadata only. Source and visual parity HOLD. No deployment.
+
+Run npm ci; npm test; node tools/v9/offline.mjs [authorized build directory]; npm run build; npm run test:browser.
