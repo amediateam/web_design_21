@@ -1,0 +1,35 @@
+{
+  "testedCommit": "656cb52e2f7ae901787ed1e2aee233ec7b2ab168",
+  "run": 49981391981,
+  "job": 154063068268,
+  "artifact": 17083161364,
+  "unitTests": {
+    "pass": 44,
+    "fail": 0,
+    "newSynthetic": 20,
+    "historical": 24
+  },
+  "browserTests": {
+    "pass": 16,
+    "fail": 0,
+    "scope": "unchanged local scaffold only"
+  },
+  "npmCi": "PASS",
+  "build": "PASS",
+  "historicalV3Paths": 56,
+  "historicalV3Identical": 56,
+  "previousV2Paths": 47,
+  "previousV2Identical": 47,
+  "lockEntries": 125,
+  "offline": {
+    "files": 0,
+    "verifiedFiles": 0,
+    "bindings": 0,
+    "reactCalls": 0,
+    "viteTables": 0,
+    "viteStaticCalls": 0,
+    "productionRequests": 0
+  },
+  "originalSourceStatus": "HOLD",
+  "productionNetworkRequests": 0
+}
