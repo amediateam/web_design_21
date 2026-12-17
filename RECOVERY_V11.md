@@ -15,3 +15,5 @@ npm ci; npm test; npm run build; npm run test:browser
 Next gate: receive authorized build; verify matching bodies; inspect maps locally; recover module edges/component boundaries/CSS; compare against authorized original screenshots/runtime. Stop further speculative interpreter development. No deployment.
 
 Initial V11 CI 49990567919 stopped on V10 ZIP hash mismatch. Local ZIP manifest retained; CI now records the actual ZIP size/hash and distinguishes packaging differences from exact member identity. All member names, lengths, hashes and CRCs remain mandatory; mismatched member content fails audit. ZIP mismatch is not closed as byte-identical.
+
+Diagnostic CI 49990697010 confirmed all 13 member hashes. The V10 ZIP discrepancy was a transcription typo in the V11 manifest, corrected against the independently downloaded ZIP and the CI report. Strict ZIP identity is required again.

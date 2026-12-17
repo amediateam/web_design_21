@@ -54,6 +54,7 @@ def consolidate(a,b,snapshot):
 def main():
     p=argparse.ArgumentParser();p.add_argument('artifact_directory',type=pathlib.Path);p.add_argument('--output',type=pathlib.Path,default=ROOT/'evidence/v11/generated/report.json');args=p.parse_args()
     m=read('evidence/v11/artifact-manifest.json'); packaging=[]; data=verify_artifacts(args.artifact_directory,m,packaging)
+    if not all(x['zipExact'] for x in packaging): raise ValueError('strict ZIP identity gate failed')
     v1=data[(1,'inventory.json')]; v2=data[(2,'inventory.json')]
     if v1!=read('evidence/v1/inventory.json'): raise ValueError("committed V1 inventory differs")
     snap=read('evidence/v3/entry-snapshot.json')
